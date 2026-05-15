@@ -1,0 +1,173 @@
+{
+  "summary": {
+    "total": 26,
+    "passed": 26,
+    "failed": 0,
+    "score": 100.0
+  },
+  "sections": [
+    {
+      "name": "Structure Tests",
+      "marker": "structure",
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100.0,
+      "tests": [
+        {
+          "name": "test_agent_directory_exists",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_app_directory_exists",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_requirements_txt_exists",
+          "outcome": "passed",
+          "duration": 0.0002
+        }
+      ]
+    },
+    {
+      "name": "Server Tests",
+      "marker": "server",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "score": 0.0,
+      "tests": []
+    },
+    {
+      "name": "Agent Tests",
+      "marker": "agent_tests",
+      "total": 23,
+      "passed": 23,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100.0,
+      "tests": [
+        {
+          "name": "test_get_model_name",
+          "outcome": "passed",
+          "duration": 0.0054
+        },
+        {
+          "name": "test_get_temperature",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_get_system_prompt",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_greeting_handler_fallback",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_run_agent_m2_miss",
+          "outcome": "passed",
+          "duration": 0.0014
+        },
+        {
+          "name": "test_stream_exception_fallback",
+          "outcome": "passed",
+          "duration": 0.0016
+        },
+        {
+          "name": "test_invoke_exception_fallback",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_greeting_handler_returns_hello_for_any_input",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_greeting_handler_with_empty_string",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_greeting_handler_with_long_message",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_greeting_handler_with_special_chars",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_greeting_handler_returns_string",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_invoke_returns_hello_greeting",
+          "outcome": "passed",
+          "duration": 0.0004
+        },
+        {
+          "name": "test_invoke_handles_empty_input",
+          "outcome": "passed",
+          "duration": 0.0004
+        },
+        {
+          "name": "test_stream_yields_greeting",
+          "outcome": "passed",
+          "duration": 0.0004
+        },
+        {
+          "name": "test_invoke_response_within_time",
+          "outcome": "passed",
+          "duration": 0.0004
+        },
+        {
+          "name": "test_build_mock_tools_missing_file",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_build_mock_tools_invalid_json",
+          "outcome": "passed",
+          "duration": 0.0015
+        },
+        {
+          "name": "test_build_mock_tools_with_valid_file",
+          "outcome": "passed",
+          "duration": 0.1597
+        },
+        {
+          "name": "test_build_mock_tools_empty_servers",
+          "outcome": "passed",
+          "duration": 0.0004
+        },
+        {
+          "name": "test_get_mcp_tools_ibd_testing_mode",
+          "outcome": "passed",
+          "duration": 0.0024
+        },
+        {
+          "name": "test_get_mcp_tools_ibd_testing_no_file",
+          "outcome": "passed",
+          "duration": 0.0009
+        },
+        {
+          "name": "test_mock_tool_coroutine_returns_json",
+          "outcome": "passed",
+          "duration": 0.0018
+        }
+      ],
+      "coverage": 87.79
+    }
+  ]
+}
